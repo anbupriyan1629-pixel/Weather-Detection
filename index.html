@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select City</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            text-align: center;
+            padding: 50px;
+        }
+        h1 { color: #333; }
+        select, button {
+            padding: 10px;
+            font-size: 16px;
+            margin: 10px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+<h1>🌦️ Select City</h1>
+<form method="POST">
+    <select name="city">
+        <optgroup label="🌏 Asia">
+            <option>Chennai</option>
+            <option>Coimbatore</option>
+            <option>Tokyo</option>
+            <option>Dubai</option>
+        </optgroup>
+        <optgroup label="🌍 Europe">
+            <option>London</option>
+            <option>Paris</option>
+            <option>Berlin</option>
+        </optgroup>
+        <optgroup label="🌎 North America">
+            <option>New York</option>
+            <option>Los Angeles</option>
+        </optgroup>
+        <optgroup label="🌍 Africa">
+            <option>Cairo</option>
+            <option>Nairobi</option>
+        </optgroup>
+        <optgroup label="🌏 Australia/Oceania">
+            <option>Sydney</option>
+            <option>Melbourne</option>
+        </optgroup>
+    </select>
+    <button type="submit">Check Weather</button>
+</form>
+</body>
+</html>
